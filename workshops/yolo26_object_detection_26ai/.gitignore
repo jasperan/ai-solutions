@@ -1,0 +1,17 @@
+datasets/
+runs/
+*.pt
+*.onnx
+.venv/
+__pycache__/
+.env
+*.log
+events.jsonl
+frames/
+demo.mp4
+out*/
+prelabeled/
+smoke_out/
+*.bak
+bus.jpg
+out_demo.mp4
